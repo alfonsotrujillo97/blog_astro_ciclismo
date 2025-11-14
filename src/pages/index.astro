@@ -1,0 +1,95 @@
+---
+import BaseHead from '../components/BaseHead.astro';
+import Footer from '../components/Footer.astro';
+import Header from '../components/Header.astro';
+import { SITE_DESCRIPTION, SITE_TITLE } from '../consts';
+---
+
+<!doctype html>
+<html lang="en">
+	<head>
+		<BaseHead title={SITE_TITLE} description={SITE_DESCRIPTION} />
+	</head>
+	<body>
+		<Header />
+		<main>
+			<h1>Ciclismo de Montaña</h1>
+			<p>
+				Este es un blog realizado utilizando el Framework de <a href="https://astro.build/">Astro.</a>
+			</p>
+			<h2>¿Que es el ciclismo de montaña?</h2>
+			<p>
+				Es un deporte, el cual consiste en montar una bicicleta diseñada para circular por terrenos
+				complicados, no pavimentados, pendientes inclinadas y demas terrenos considerados como terracerias,
+				como son montañas, bosques o deciertos. Este como la mayoria de los deportes se puede disfrutar
+				tanto de manera recreativa, como competitiva. 
+			</p>
+			<p>
+				Por sus siglas en ingles MTB (Mountain Biking), se considera como un deporte que consiste en 
+				montar una bicicleta de montaña en terrenos montañosos.
+			</p>
+			<p>
+				En este blog te mostraremos algunas de las rutas principales que existen en el estado de 
+				<a href="https://maps.app.goo.gl/7EoD3rECueZ6soxR9">Morelia, Michoacan</a>.
+			</p>
+			<p>
+				Dentro del ciclismo de montaña, encotramos algunas categorias: 
+				<ul>
+					<li><strong>Enduro</strong>
+						<p>
+							Es la forma mas basica dentro del ciclismo de montaña.
+							Consiste en subir una montaña pedalenado por caminos no tan exigentes, posteriormente
+							al llegar a la cima, se debe de bajar la monntaña lo mas rapido posible.
+						</p>
+					</li>
+					<li><strong>Downhill(DHI)</strong>
+						<p>
+							Consiste en una competicion en la cual, los participantes inician en la cima 
+							de una montaña y ganara quien baje en el menor tiempo posible, cabe mencionar que 
+							suelen ser recorridos peligrosos, debido a las altas velocidades que se alcanzan al 
+							bajar la montaña, incluyendo curvas cerradas, obstaculos de la naturaleza y demas. 
+						</p>
+					</li>
+					<li><strong>Cross Country</strong>
+						<p>
+							Esta es una diciplina mas fisica que tecnica, ya que se pueden incluir diferentes
+							tipos de caminos durante el mismo recorrido, como subidas, bajadas, terrenos fangosos, 
+							pavimimento, senderos estrechos e irregulares, en pocas palabras, se convierte en recorridos
+							de campo traviesa.
+						</p>
+					</li>
+					<li><strong>Freeride</strong>
+						<p>
+							Esta es una disciplina parecida al Downhill, ya que se realiza en ambientes naturales
+							y cuesta abajo, con la diferencia de que se deben de realiar trucos, los cuales son puntuados
+							por los jueces calificatorios. Por lo cual la pista se puede llegar a convertir en una especie
+							de skatepark, lo cual lo convierte en una disciplina estrictamente tecnica.
+						</p>
+					</li>
+					<li><strong>Four-Cross(4x)</strong>
+						<p>
+							Es una disciplina nueva, la cual se considera muy explosiva, ya que se realiza en senderos
+							muy cortos, donde solo compiten 4 riders, suelen ser carrerras colina abajo. En este tipo de 
+							competencias se hace una serie de eliminatorias, para conocer a los ganadores.
+						</p>
+					</li>
+					<li><strong>Dual Slalom</strong>
+						<p>
+							Es una disciplina parecida al 4X, solo que aqui solamente corren 2 riders, en circuitos
+							identicos, pero paralelos, realizan dos carreras, una en cada circuito, para finalmente
+							hacer una suma de los tiempos realizados en cada circuito por cada rider.
+						</p>
+					</li>
+					<li><strong>Alpine Snow Bike</strong>
+						<p>
+							Es una variante del Downhill, solo que este se practica exclusivamente en temporada
+							de invierno sobre la nieve, lo cual lo hace una disciplina extrema, ya que es cuesta abajo,
+							evadiendo obstaculos y a temperaturas bajo cero.
+						</p>
+					</li>
+				</ul>
+			</p>
+		</main>
+		<Footer />
+	</body>
+</html>
